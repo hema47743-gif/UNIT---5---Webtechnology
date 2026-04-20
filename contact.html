@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | Department of Computer Science</title>
+    <link rel="stylesheet" href="contact.css">
+</head>
+
+<body>
+        <h1>Department of Computer Science</h1>
+        <h2>Contact Us</h2>
+
+        <nav>
+            <a href="index.html">Home</a> |
+            <a href="faculty.html">Faculty</a> |
+            <a href="courses.html">Courses</a> |
+            <a href="timetable.html">Timetable</a> |
+            <a href="contact.html">Contact</a>
+        </nav>
+        <h3>Contact Information</h3>
+        
+        <p><b>Address:</b> Loyola College, Chennai</p>
+        <p><b>Phone:</b> 9876543210</p>
+        <p><b>Email:</b> csdept@loyolacollege.com</p>
+
+        <h3>Send a Message</h3>
+        <form class="myform" onsubmit="return validateForm()"></form>
+          
+    <label>
+        Name:
+        <input type="text" id="name" required>
+    </label>
+    <br><br>
+
+    <label>
+        Email:
+        <input type="email" id="email" required>
+    </label>
+    <br><br>
+
+    <label>
+        Message:
+        <textarea rows="4" cols="30" required></textarea>
+    </label>
+    <br><br>
+
+    <input type="submit" value="Submit">
+    <input type="reset" value="Clear">
+
+
+        </form>
+    <footer>
+        <hr>
+        <p>&copy; 2026 Department of Computer Science</p>
+        <p>Loyola College, Chennai</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
